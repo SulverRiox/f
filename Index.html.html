@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Flashcard Review</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #2b5876, #4e4376);
+      color: #fff;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 3rem;
+      animation: dropIn 1.2s ease-out forwards;
+      opacity: 0;
+    }
+
+    @keyframes dropIn {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      position: relative;
+      height: 180px;
+      background: #ffffff;
+      color: #333;
+      border-radius: 15px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .question {
+      padding: 20px;
+      font-weight: bold;
+      font-size: 1.1rem;
+      text-align: center;
+    }
+
+    .answer {
+      position: absolute;
+      inset: 0;
+      background: #4e4376;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+      transform: translateY(100%);
+      opacity: 0;
+      transition: transform 0.5s ease, opacity 0.5s ease;
+    }
+
+    .card:hover .answer {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>CSS & HTML Flashcard Review</h1>
+
+  <div class="card-container">
+
+    <div class="card">
+      <div class="question">What does CSS stand for?</div>
+      <div class="answer">Cascading Style Sheets</div>
+    </div>
+
+    <div class="card">
+      <div class="question">What property creates animations?</div>
+      <div class="answer">@keyframes</div>
+    </div>
+
+    <div class="card">
+      <div class="question">What triggers a hover effect?</div>
+      <div class="answer">The :hover pseudo-class</div>
+    </div>
+
+    <div class="card">
+      <div class="question">What property changes element size?</div>
+      <div class="answer">transform: scale()</div>
+    </div>
+
+    <div class="card">
+      <div class="question">What property controls transition speed?</div>
+      <div class="answer">transition-duration</div>
+    </div>
+
+    <div class="card">
+      <div class="question">What hides overflowing content?</div>
+      <div class="answer">overflow: hidden</div>
+    </div>
+
+    <div class="card">
+      <div class="question">What layout system uses rows & columns?</div>
+      <div class="answer">CSS Grid</div>
+    </div>
+
+    <div class="card">
+      <div class="question">What property changes opacity?</div>
+      <div class="answer">opacity</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
